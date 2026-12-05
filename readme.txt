@@ -3,7 +3,7 @@ Contributors: webmuehle
 Donate link: https://www.webmuehle.at/
 Tags: court booking, tennis booking, padel booking, sports reservation, pickleball, tennis club, booking system, court management
 Requires at least: 3.0.1
-Tested up to: 7.1.3
+Tested up to: 7.1.5
 Stable tag: 1.12.5
 Requires PHP: 5.2.4
 License: GPLv2 or later
