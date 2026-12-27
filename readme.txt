@@ -4,7 +4,7 @@ Donate link: https://www.webmuehle.at/
 Tags: court booking, tennis booking, padel booking, sports reservation, pickleball, tennis club, booking system, court management
 Requires at least: 3.0.1
 Tested up to: 7.1.5
-Stable tag: 1.12.5
+Stable tag: 1.12.6
 Requires PHP: 5.2.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -151,6 +151,9 @@ More information:
 
 == Upgrade Notice ==
 
+= 1.12.6 =
+Fixed anonymization mode display for event participants
+
 = 1.12.5 =
 Improved database query handling
 
@@ -173,6 +176,9 @@ Improved weekly events logic
 Introduced optional participant joining for events, including recurring events, with frontend join/leave functionality and improved database support.
 
 == Changelog ==
+
+= 1.12.6 =
+* Fixed anonymization mode display for event participants
 
 = 1.12.5 =
 * Improved database query handling
