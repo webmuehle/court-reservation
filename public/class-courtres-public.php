@@ -288,7 +288,7 @@ class Courtres_Public extends Courtres_Base {
 			return 0;
 		}
 
-		return $anonymization->option_value;
+		return (int) $anonymization->option_value;
 	}
 
 	public function getCourtresClosed($courtID) {
@@ -569,6 +569,8 @@ class Courtres_Public extends Courtres_Base {
 		if ( empty( $occurrence_date ) || empty( $block->attach_enabled ) ) {
 			return '';
 		}
+
+		$anonymization_mode = (int) $anonymization_mode;
 
 		$link_join = '';
 		$link_leave = '';
